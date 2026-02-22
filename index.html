@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fortune Teller</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Fortune Teller</h1>
+
+    <form action="/result" method="POST">
+        <input type="text" name="name" placeholder="Enter Name" required>
+        <input type="number" name="age" placeholder="Enter Age" required>
+        <input type="date" name="dob" required>
+
+        <select name="choice" required>
+            <option value="career">Career</option>
+            <option value="general">General</option>
+        </select>
+
+        <button type="submit">Get Fortune</button>
+    </form>
+
+</div>
+
+</body>
+</html>
